@@ -1,0 +1,23 @@
+:root{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#172b30;background:#f6f8f3;--ink:#172b30;--accent:#17614f;--tint:#e0efe4;--line:#d3ddda}
+*{box-sizing:border-box}
+body{margin:0;line-height:1.65}
+a{color:var(--accent);text-underline-offset:.2em} a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ac4b18;outline-offset:4px}
+.shell{width:min(100% - 2rem,64rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-10rem;padding:.6rem;background:white}.skip:focus{top:.5rem;z-index:2}
+.bar{background:#fff;border-bottom:1px solid var(--line)}.bar .shell{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{font-weight:800;text-decoration:none;font-size:1.15rem}.bar nav{display:flex;gap:clamp(.8rem,3vw,1.8rem)}.bar nav a{color:var(--ink);font-weight:650;text-decoration:none}
+.hero{background:var(--tint);padding:clamp(1.6rem,5vw,4.25rem);border-radius:26px;margin:1.3rem 0 1.6rem;position:relative;overflow:hidden}
+.home{background:#173b34;color:#fff;padding-block:clamp(2.3rem,7vw,5.2rem)}.home::after{content:"";position:absolute;width:22rem;height:22rem;right:-5rem;bottom:-11rem;border:1px solid #95b79e;border-radius:50%;box-shadow:0 0 0 28px #264e43,0 0 0 56px #30574b;pointer-events:none}.home>*{position:relative;z-index:1}
+h1,h2,p{margin-top:0}h1{font-size:clamp(2.05rem,6vw,4rem);line-height:1.18;margin-bottom:.65rem;letter-spacing:.01em}h2{line-height:1.28;font-size:1.45rem;margin-bottom:.9rem}.hero p{font-size:1.08rem;max-width:36rem;margin-bottom:0}.hero .eyebrow{font-size:.9rem;font-weight:750;letter-spacing:.1em;margin-bottom:.5rem}
+.hero.compact{padding-block:clamp(1.5rem,4vw,2.6rem)}.hero.compact h1{font-size:clamp(1.8rem,5vw,3.15rem)}
+.primary,button{display:inline-block;background:var(--accent);color:#fff;font:inherit;font-weight:750;padding:.68rem 1rem;border:1px solid var(--accent);border-radius:9px;text-decoration:none;cursor:pointer;min-height:44px}.home .primary{margin-top:1.2rem;background:#f4f6ec;color:#173b34;border-color:#f4f6ec}.secondary{background:#fff;color:var(--accent)}
+.theme-1{--accent:#385394;--tint:#e7edfb}.theme-2{--accent:#166579;--tint:#dff1f4}.theme-3{--accent:#506825;--tint:#eaf0d9}.theme-4{--accent:#88501a;--tint:#f7ead6}
+.section{margin:1.6rem 0}.units,.lesson{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.unit-card,.activity-card,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:1.2rem 1.45rem}
+.unit-card,.activity-card{color:var(--ink);text-decoration:none;display:block}.unit-card{border-top:6px solid var(--accent)}.unit-card:hover,.activity-card:hover{background:var(--tint)}.unit-card span,.activity-card span,.unit-card b,.activity-card b{color:var(--accent);font-weight:750}.unit-card strong{display:block;font-size:1.42rem;margin:.16rem 0}.unit-card p{margin-bottom:.55rem}
+.crumb{display:inline-flex;align-items:center;min-height:44px;margin-top:.55rem}.activity-list{display:grid;gap:.65rem}.activity-card{display:grid;grid-template-columns:3rem 1fr auto;align-items:center;padding-block:.85rem}.activity-card strong{font-size:1.12rem}
+.lesson{grid-template-columns:3fr 2fr;align-items:start}.panel{margin-bottom:1rem}.evidence{background:var(--tint)}.prompt{border-left:3px solid var(--accent);padding-left:.65rem;margin-bottom:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:700;padding:0;margin-bottom:.65rem}.choice{display:flex;align-items:center;gap:.65rem;padding:.62rem .7rem;margin-bottom:.5rem;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-height:44px}.choice:has(input:checked){border-color:var(--accent);background:var(--tint)}input{accent-color:var(--accent);width:1rem;height:1rem;flex:none}
+.controls{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.feedback{padding:.7rem .85rem;margin:1rem 0 0;border-radius:8px;background:var(--tint)}.feedback[data-result="retry"]{background:#fbefdf}.next{text-align:right}.next a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:1.6rem 0;color:#4b5d57;font-size:.9rem}
+@media(max-width:660px){.units,.lesson{grid-template-columns:1fr}.home::after{opacity:.42}.panel{padding:1rem}.bar .shell{gap:.5rem}.bar nav{font-size:.91rem}}
